@@ -1,0 +1,28 @@
+# Mughel Mahalingam
+
+> Mughel Mahalingam (also known as Post247) is a business student in Chennai, India. He is completing a Pearson BTEC Level 5 HND in Business at Kings Cornerstone International College (KCIC) in June 2027, is building skills in Excel, SQL and Power BI, and is aiming for business analyst and junior data analyst roles.
+
+## Pages
+
+- [About](https://post247.github.io/): summary, current study and skills work, interests, contact
+- [CV](https://post247.github.io/cv.html): education, experience, skills with levels, certification, languages
+- [Projects](https://post247.github.io/projects.html): project status and what is planned
+
+## Key facts
+
+- Name: Mughel Mahalingam. Online handle: Post247.
+- Based in: Chennai, Tamil Nadu, India.
+- Studying: Pearson BTEC Level 5 HND in Business, KCIC, graduating June 2027.
+- Skills: Excel and Google Sheets (intermediate); SQL and Power BI (beginner). Also requirements gathering, user stories, user journeys, product documentation, stakeholder communication.
+- Certificates: Claude Academy: Claude 101 (Anthropic, Sep 2026); Advanced Excel & VBA Macros (FITA Academy, Jul 2026); Generative AI Mastermind (Outskill, Jun 2026); Intermediate SQL (DataCamp, May 2026). In preparation: IIBA Entry Certificate in Business Analysis (ECBA).
+- Experience: founder and president of the KCIC Gaming Club (July 2026 to present).
+- Languages: Tamil (native), English (C1), Hindi (intermediate), German (elementary).
+- Target roles: business analyst, junior data analyst. Interests: AI tools and agents, product discovery, requirements documentation, feature prioritisation, AI-enabled workflow improvement.
+- Availability: 3-month internship in India, Chennai or remote.
+- Contact: mughel.nalini@gmail.com
+- Profiles: https://www.linkedin.com/in/mughel-mahalingam and https://github.com/Post247
+
+## Notes
+
+- Skill levels on the CV are self-assessed (Excel intermediate; SQL and Power BI beginner).
+- No finished portfolio projects are published yet. The Projects page states the current status of each.
